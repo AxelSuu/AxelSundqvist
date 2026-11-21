@@ -190,6 +190,7 @@ a { color: inherit; text-decoration: none; }
 
 .ch-tags { font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bone-34); line-height: 2; }
 .ch-tags { display: flex; flex-wrap: wrap; gap: 0 18px; }
+.ch-tags span { white-space: nowrap; }
 
 .go {
   font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;
