@@ -22,6 +22,8 @@ export type Chapter = {
   alt?: string
   /* object-position, when centre is the wrong part of the frame to keep */
   position?: string
+  /* The image carries its own words, so it sits back, clear of the type. */
+  textInImage?: boolean
   facts: [string, string][]
   tags: string[]
   href?: string
@@ -64,7 +66,7 @@ export const CHAPTERS: Chapter[] = [
     line: 'Moving moisture with low-frequency pressure waves instead of heat. I worked with a small R&D team developing and testing infrasound-based grain-drying technology.',
     image: '/images/infradryer.jpg',
     alt: 'An Infrasonik project slide: infrasound drying for grain and biomass, co-funded by the European Union, with RISE, Skogforsk and KR Teknik as partners',
-    position: '20% center',
+    textInImage: true,
     facts: [
       ['Role', 'Intern'],
       ['Work', 'Prototype, lab test, docs'],

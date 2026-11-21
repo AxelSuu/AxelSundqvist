@@ -7,7 +7,12 @@ export default function Chapter({ chapter }: { chapter: Ch }) {
   const isRepo = chapter.href?.includes('github')
 
   return (
-    <section ref={ref} id={chapter.id} className="chapter">
+    <section
+      ref={ref}
+      id={chapter.id}
+      className="chapter"
+      data-text-in-image={chapter.textInImage || undefined}
+    >
       <div className="chapter-media">
         {chapter.image && (
           <FrameImage
