@@ -42,7 +42,6 @@ export const CHAPTERS: Chapter[] = [
       ['Stack', 'C, Bash, embedded Linux'],
     ],
     tags: ['Radio hardware', 'Drivers', 'Hardware testing', 'CI'],
-    href: 'https://www.linkedin.com/in/axel-sundqvist/',
   },
   {
     id: 'esp32',
