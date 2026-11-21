@@ -47,7 +47,7 @@ export const CHAPTERS: Chapter[] = [
   {
     id: 'esp32',
     kicker: 'Personal embedded project, ESP32-S3',
-    title: 'Wireless control\nsystem design',
+    title: 'Pong over Wi-Fi\non an ESP32',
     line: 'I built a wireless ESP-IDF project: the board raises its own Wi-Fi access point and communicates over WebSocket, with FreeRTOS tasks, queues and priorities.',
     image: '/images/esp32.jpg',
     alt: 'An ESP32-S3 development board wired to a small OLED display, resting on a page of handwritten Fourier analysis',
