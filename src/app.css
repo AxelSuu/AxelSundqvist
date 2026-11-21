@@ -189,7 +189,7 @@ a { color: inherit; text-decoration: none; }
 .facts dd { margin: 0; font-size: 13px; font-weight: 400; color: var(--bone); }
 
 .ch-tags { font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bone-34); line-height: 2; }
-.ch-tags span + span::before { content: '·'; padding: 0 8px; }
+.ch-tags { display: flex; flex-wrap: wrap; gap: 0 18px; }
 
 .go {
   font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;

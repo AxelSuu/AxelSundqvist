@@ -222,6 +222,7 @@ footer.end {
   display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap;
   font-size: 14px; color: var(--ink-64);
 }
+footer.end > span { display: flex; gap: 20px; flex-wrap: wrap; }
 
 /* Shiki writes its theme background inline, so the override needs the same
    weight; the blocks belong on the tinted ground the rest of the page uses. */

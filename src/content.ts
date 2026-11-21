@@ -30,7 +30,7 @@ export type Chapter = {
 export const CHAPTERS: Chapter[] = [
   {
     id: 'ericsson',
-    kicker: 'Ericsson Summer R&D Internship · Stockholm · 2026',
+    kicker: 'Ericsson Summer R&D Internship, Stockholm, 2026',
     title: 'Where the software\ntouches silicon',
     line: 'I developed radio hardware drivers for Ericsson’s radios, worked target agnostic so one implementation serves several platforms, and delivered the nightly CI hardware tests that verify them.',
     image: '/images/ericsson-team.jpg',
@@ -39,14 +39,14 @@ export const CHAPTERS: Chapter[] = [
     facts: [
       ['Role', 'R&D Summer Intern'],
       ['Team', 'Radio Unit XCS'],
-      ['Stack', 'Embedded Linux · C · Bash'],
+      ['Stack', 'C, Bash, embedded Linux'],
     ],
     tags: ['Radio hardware', 'Drivers', 'Hardware testing', 'CI'],
     href: 'https://www.linkedin.com/in/axel-sundqvist/',
   },
   {
     id: 'esp32',
-    kicker: 'Personal embedded project · ESP32-S3',
+    kicker: 'Personal embedded project, ESP32-S3',
     title: 'Wireless control\nsystem design',
     line: 'I built a wireless ESP-IDF project: the board raises its own Wi-Fi access point and communicates over WebSocket, with FreeRTOS tasks, queues and priorities.',
     image: '/images/esp32.jpg',
@@ -55,14 +55,14 @@ export const CHAPTERS: Chapter[] = [
     facts: [
       ['Target', 'ESP32-S3'],
       ['Runtime', 'FreeRTOS / ESP-IDF'],
-      ['Protocol', 'Wi-Fi AP · WebSocket · SPI'],
+      ['Protocol', 'Wi-Fi AP, WebSocket, SPI'],
     ],
     tags: ['C', 'ESP-IDF', 'FreeRTOS', 'Wi-Fi'],
     href: 'https://github.com/AxelSuu/ESP32-Wi-Fi-Pong',
   },
   {
     id: 'infrasonik',
-    kicker: 'Infrasonik Intern · Stockholm · 2022-23',
+    kicker: 'Infrasonik Intern, Stockholm, 2022-23',
     title: 'Drying grain\nwith sound',
     line: 'Moving moisture with low-frequency pressure waves instead of heat. I worked with a small R&D team developing and testing infrasound-based grain-drying technology.',
     image: '/images/infradryer.jpg',
@@ -71,14 +71,14 @@ export const CHAPTERS: Chapter[] = [
     fit: 'cover',
     facts: [
       ['Role', 'Intern'],
-      ['Work', 'Prototype · lab test · docs'],
+      ['Work', 'Prototype, lab test, docs'],
       ['Result', 'Taken to product'],
     ],
     tags: ['Infrasound', 'Prototyping', 'Lab testing'],
   },
   {
     id: 'pyquant',
-    kicker: 'Personal ML project · PyQuant',
+    kicker: 'Personal ML project, PyQuant',
     title: 'Forecasting over\nmultiple horizons',
     line: 'I wrapped a Temporal Fusion Transformer in a pipeline that produces multi-horizon probabilistic forecasts, with automated nightly CI validation.',
     image: '/images/pystock.jpg',
@@ -86,7 +86,7 @@ export const CHAPTERS: Chapter[] = [
     fit: 'contain',
     facts: [
       ['Model', 'Temporal Fusion Transformer'],
-      ['Stack', 'PyTorch · Market data vendors'],
+      ['Stack', 'PyTorch, market data vendors'],
       ['Validation', 'Nightly CI'],
     ],
     tags: ['Python', 'PyTorch', 'Time series', 'CI'],
@@ -94,7 +94,7 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     id: 'profile',
-    kicker: 'Linköping · Stockholm',
+    kicker: 'Linköping and Stockholm',
     title: 'Who is\nAxel Sundqvist',
     line: 'Grain dryers, radio hardware, forecasting models. I like turning difficult problems into useful systems.',
     image: '/images/me2.jpg',
