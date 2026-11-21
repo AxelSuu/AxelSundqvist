@@ -14,7 +14,7 @@ export default function Overture() {
       </div>
 
       <h1 className="overture-name">
-        <span>Axel</span>
+        <span>Axel</span>{' '}
         <span>Sundqvist</span>
       </h1>
 
