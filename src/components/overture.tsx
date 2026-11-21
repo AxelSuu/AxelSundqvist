@@ -22,7 +22,8 @@ export default function Overture() {
 
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 40, flexWrap: 'wrap', alignItems: 'flex-end' }}>
         <p className="overture-sub">
-          Hardware. Software. Systems. Fourth-year M.Sc. student in communication systems at Linköping University. 
+          Hardware. Software. Systems. Fourth-year M.Sc. student in Applied Physics and Electrical Engineering at Linköping University,
+          specialising in communication systems.
           R&D Intern experience in radio hardware drivers at Ericsson.
         </p>
 

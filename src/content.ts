@@ -101,7 +101,7 @@ export const CHAPTERS: Chapter[] = [
     alt: 'Axel Sundqvist',
     fit: 'cover',
     facts: [
-      ['Studying', 'M.Sc. Applied Physics & EE'],
+      ['Studying', 'M.Sc. Applied Physics and Electrical Engineering'],
       ['At', 'Linköping University, 2023-2028'],
       ['Also', 'Behind the bar at VilleValla'],
     ],
