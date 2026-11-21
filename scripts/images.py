@@ -44,8 +44,7 @@ def widths_for(native: int) -> list[int]:
 def build(path: Path) -> dict:
     im = Image.open(path).convert('RGB')  # every one of these is a backdrop
     stem = path.stem
-    # A plot carries thin lines and small type; a photograph does not.
-    quality = 90 if stem == 'pystock' else 82
+    quality = 82
 
     ws = widths_for(im.width)
     for w in ws:

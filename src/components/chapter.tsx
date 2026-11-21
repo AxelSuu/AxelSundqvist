@@ -8,13 +8,14 @@ export default function Chapter({ chapter }: { chapter: Ch }) {
 
   return (
     <section ref={ref} id={chapter.id} className="chapter">
-      <div className="chapter-media" data-fit={chapter.fit}>
-        <FrameImage
-          src={chapter.image}
-          alt={chapter.alt}
-          fit={chapter.fit}
-          style={chapter.position ? { objectPosition: chapter.position } : undefined}
-        />
+      <div className="chapter-media">
+        {chapter.image && (
+          <FrameImage
+            src={chapter.image}
+            alt={chapter.alt ?? ''}
+            style={chapter.position ? { objectPosition: chapter.position } : undefined}
+          />
+        )}
       </div>
 
       <div className="chapter-text">

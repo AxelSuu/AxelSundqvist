@@ -17,11 +17,11 @@ export type Chapter = {
   kicker: string
   title: string
   line: string
-  image: string
-  alt: string
+  /* No image: a plain dark frame. */
+  image?: string
+  alt?: string
   /* object-position, when centre is the wrong part of the frame to keep */
   position?: string
-  fit: 'cover' | 'contain'
   facts: [string, string][]
   tags: string[]
   href?: string
@@ -35,7 +35,6 @@ export const CHAPTERS: Chapter[] = [
     line: 'I developed radio hardware drivers for Ericsson’s radios, worked target agnostic so one implementation serves several platforms, and delivered the nightly CI hardware tests that verify them.',
     image: '/images/ericsson-team.jpg',
     alt: 'The Radio Unit software team at Ericsson’s Kista campus',
-    fit: 'cover',
     facts: [
       ['Role', 'R&D Summer Intern'],
       ['Team', 'Radio Unit XCS'],
@@ -50,7 +49,6 @@ export const CHAPTERS: Chapter[] = [
     line: 'I built a wireless ESP-IDF project: the board raises its own Wi-Fi access point and communicates over WebSocket, with FreeRTOS tasks, queues and priorities.',
     image: '/images/esp32.jpg',
     alt: 'An ESP32-S3 development board wired to a small OLED display, resting on a page of handwritten Fourier analysis',
-    fit: 'cover',
     facts: [
       ['Target', 'ESP32-S3'],
       ['Runtime', 'FreeRTOS / ESP-IDF'],
@@ -67,7 +65,6 @@ export const CHAPTERS: Chapter[] = [
     image: '/images/infradryer.jpg',
     alt: 'An Infrasonik project slide: infrasound drying for grain and biomass, co-funded by the European Union, with RISE, Skogforsk and KR Teknik as partners',
     position: '20% center',
-    fit: 'cover',
     facts: [
       ['Role', 'Intern'],
       ['Work', 'Prototype, lab test, docs'],
@@ -80,9 +77,6 @@ export const CHAPTERS: Chapter[] = [
     kicker: 'Personal ML project, PyQuant',
     title: 'Forecasting over\nmultiple horizons',
     line: 'I wrapped a Temporal Fusion Transformer in a pipeline that produces multi-horizon probabilistic forecasts, with automated nightly CI validation.',
-    image: '/images/pystock.jpg',
-    alt: 'A multi-horizon probabilistic forecast plotted against historical price data',
-    fit: 'contain',
     facts: [
       ['Model', 'Temporal Fusion Transformer'],
       ['Stack', 'PyTorch, market data vendors'],
@@ -96,9 +90,6 @@ export const CHAPTERS: Chapter[] = [
     kicker: 'Linköping and Stockholm',
     title: 'Who is\nAxel Sundqvist',
     line: 'Grain dryers, radio hardware, forecasting models. I like turning difficult problems into useful systems.',
-    image: '/images/me2.jpg',
-    alt: 'Axel Sundqvist',
-    fit: 'cover',
     facts: [
       ['Studying', 'M.Sc. Applied Physics and Electrical Engineering'],
       ['At', 'Linköping University, 2023-2028'],
