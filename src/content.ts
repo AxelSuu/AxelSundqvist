@@ -62,6 +62,22 @@ export const CHAPTERS: Chapter[] = [
     href: '/infrasonik/internship',
   },
   {
+    id: 'rust',
+    kicker: 'Personal embedded project, ESP32-C6, 2026',
+    title: 'An ESP-IDF server\nported to Rust',
+    line: 'Espressif’s restful_server example, rewritten from C on ESP-IDF to Rust on esp-hal and Embassy, then measured side by side.',
+    image: '/images/rust-latency.jpg',
+    alt: 'Chart of HTTP latency from a laptop on the same Wi-Fi, C on ESP-IDF 6.0 against Rust on esp-hal 1.2, per request type on a log scale',
+    textInImage: true,
+    facts: [
+      ['Binary', '934 KiB in C, 662 KiB in Rust'],
+      ['Boot to first reply', '5.1 s in C, 1.7 s in Rust'],
+      ['Large files', 'Rust 2x slower'],
+    ],
+    tags: ['Rust', 'C', 'Embassy', 'ESP-IDF'],
+    href: 'https://github.com/AxelSuu/esp-restful-server-c-to-rust',
+  },
+  {
     id: 'esp32',
     kicker: 'Personal embedded project, ESP32-S3',
     title: 'Pong over Wi-Fi\non an ESP32',
