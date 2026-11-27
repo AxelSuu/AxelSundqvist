@@ -50,42 +50,19 @@ a { color: inherit; text-decoration: none; }
   isolation: isolate;
 }
 
-/* The title card uses the full-resolution bench photo, framed on the board. */
+/* The title card shows the bench photo exactly as the Pong chapter does. */
 .overture-media { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: #08080a; }
 .overture-media img {
   width: 100%; height: 100%;
   object-fit: cover;
-  object-position: 62% 45%;
   display: block;
-  filter: grayscale(50%) brightness(0.74) contrast(0.92);
-  transform: scale(1.06);
-  will-change: transform;
-  animation: drift 52s ease-in-out infinite alternate;
+  filter: grayscale(88%) brightness(0.52) contrast(1.16);
 }
-@keyframes drift {
-  from { transform: scale(1.06) translate3d(0, 0, 0); }
-  to   { transform: scale(1.15) translate3d(-1.4%, -1.2%, 0); }
-}
-
-/* Two scrims. The vertical one does the real work: it builds a floor for the
-   type across the bottom third while leaving the board lit in the top two.
-   The horizontal one only stops the left column drifting bright.
-   Measured rather than guessed — the name clears 3.8:1 against the worst 5%
-   of what sits behind it, the standfirst 6:1. */
 .overture-media::after {
   content: '';
   position: absolute; inset: 0;
   background:
-    linear-gradient(102deg,
-      rgba(10,10,11,0.52) 0%,
-      rgba(10,10,11,0.18) 45%,
-      rgba(10,10,11,0.28) 100%),
-    linear-gradient(to bottom,
-      rgba(10,10,11,0.52) 0%,
-      rgba(10,10,11,0.06) 22%,
-      rgba(10,10,11,0.32) 44%,
-      rgba(10,10,11,0.78) 74%,
-      rgba(10,10,11,0.92) 100%);
+    linear-gradient(to top, rgba(10,10,11,0.94) 0%, rgba(10,10,11,0.55) 38%, rgba(10,10,11,0.22) 70%, rgba(10,10,11,0.5) 100%);
 }
 
 .overture-name {
@@ -124,19 +101,6 @@ a { color: inherit; text-decoration: none; }
   object-fit: cover;
   display: block;
   filter: grayscale(88%) brightness(0.52) contrast(1.16);
-}
-
-/* Text inside a photograph turns to noise behind the title, so that image
-   takes the top right of the frame and fades out before it reaches the type. */
-.chapter[data-text-in-image] .chapter-media img {
-  position: absolute; top: 5vh; right: clamp(20px, 4vw, 46px);
-  width: auto; height: auto;
-  max-width: 56%; max-height: 44vh;
-  filter: grayscale(70%) brightness(0.62) contrast(1.02);
-  mask-image:
-    linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
-    linear-gradient(to bottom, transparent, #000 8%, #000 88%, transparent);
-  mask-composite: intersect;
 }
 
 /* A gradient floor so the type always has something to sit on */
@@ -290,10 +254,12 @@ a { color: inherit; text-decoration: none; }
   .overture { min-height: 84svh; }
   .chapter { min-height: 64svh; }
 
-  .chapter[data-text-in-image] { padding-top: 250px; }
+  /* A chart or slide in a phone-tall frame would be cropped to a sliver, so
+     it sits whole across the top and the type starts below it. */
+  .chapter[data-text-in-image] { padding-top: 62vw; }
   .chapter[data-text-in-image] .chapter-media img {
-    top: 24px; right: 0; left: 0; margin: 0 auto;
-    max-width: calc(100% - 24px); max-height: 210px;
+    height: auto;
+    mask-image: linear-gradient(to bottom, #000 75%, transparent);
   }
 
   .ch-foot { flex-direction: column; align-items: flex-start; gap: 20px; }
@@ -302,5 +268,4 @@ a { color: inherit; text-decoration: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .js .reveal, .js .chapter-media img { opacity: 1; transform: none; transition: none; }
-  .overture-media img { animation: none; transform: scale(1.02); }
 }
