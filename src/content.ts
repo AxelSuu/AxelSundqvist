@@ -90,13 +90,13 @@ export const CHAPTERS: Chapter[] = [
   {
     id: 'profile',
     kicker: 'Linköping and Stockholm',
-    title: 'Who is\nAxel Sundqvist',
-    line: 'Grain dryers, radio hardware, forecasting models. I like turning difficult problems into useful systems.',
+    title: 'Background',
+    line: 'M.Sc. student at Linköping University, 2023 to 2028, specialising in communication systems. Shifts behind the bar at VilleValla.',
     facts: [
       ['Studying', 'M.Sc. Applied Physics and Electrical Engineering'],
-      ['At', 'Linköping University, 2023-2028'],
+      ['At', 'Linköping University, 2023 to 2028'],
       ['Also', 'Behind the bar at VilleValla'],
     ],
-    tags: ['C', 'C++', 'Rust', 'Embedded Linux', 'ESP-IDF', 'PyTorch'],
+    tags: ['C', 'C++', 'Rust', 'Python', 'Embedded Linux', 'ESP-IDF'],
   },
 ]
