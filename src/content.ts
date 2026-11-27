@@ -33,8 +33,8 @@ export const CHAPTERS: Chapter[] = [
   {
     id: 'ericsson',
     kicker: 'Ericsson, Radio Unit XCS, Kista, summer 2026',
-    title: 'Radio unit drivers\nat Ericsson',
-    line: 'XCS is the embedded Linux control plane inside Ericsson’s radio units. I worked on its radio hardware drivers in C and Bash, mainly the internal Ethernet switch: ACL rules and rate limiting, 42 commits merged to master. I also automated hardware configuration tests that used to need expensive lab equipment, and they run in nightly CI.',
+    title: 'Radio drivers\nat Ericsson',
+    line: 'Switch drivers in C for Ericsson’s radio units, and the hardware tests that check them every night.',
     image: '/images/ericsson-team.jpg',
     alt: 'The Radio Unit software team at Ericsson’s Kista campus',
     facts: [
@@ -43,6 +43,23 @@ export const CHAPTERS: Chapter[] = [
       ['Stack', 'C, Bash, embedded Linux'],
     ],
     tags: ['Radio units', 'Switch drivers', 'Hardware testing', 'CI'],
+    href: '/ericsson/summer-2026',
+  },
+  {
+    id: 'infrasonik',
+    kicker: 'Infrasonik, R&D intern, Stockholm, Dec 2022 to Apr 2023',
+    title: 'Drying grain\nwith sound',
+    line: 'An infrasound grain dryer, taken from specification to a lab-tested prototype by a small R&D team.',
+    image: '/images/infradryer.jpg',
+    alt: 'An Infrasonik project slide: infrasound drying for grain and biomass, co-funded by the European Union, with RISE, Skogforsk and KR Teknik as partners',
+    textInImage: true,
+    facts: [
+      ['Role', 'Intern'],
+      ['Work', 'Prototype, lab tests, documentation'],
+      ['Result', '50% less drying energy in trials'],
+    ],
+    tags: ['Infrasound', 'Prototyping', 'Lab testing'],
+    href: '/infrasonik/internship',
   },
   {
     id: 'esp32',
@@ -58,21 +75,6 @@ export const CHAPTERS: Chapter[] = [
     ],
     tags: ['C', 'ESP-IDF', 'FreeRTOS', 'Wi-Fi'],
     href: 'https://github.com/AxelSuu/ESP32-Wi-Fi-Pong',
-  },
-  {
-    id: 'infrasonik',
-    kicker: 'Infrasonik, R&D intern, Stockholm, Dec 2022 to Apr 2023',
-    title: 'Drying grain\nwith sound',
-    line: 'Infrasonik dries grain and biomass with infrasound. As an intern in a small R&D team, I helped take the dryer from documentation and specification to a working prototype, and tested it in the lab. The trials validated a 50% cut in drying energy, and RISE and Vinnova went on to start large-scale experiments. The technology became a commercial product after I left.',
-    image: '/images/infradryer.jpg',
-    alt: 'An Infrasonik project slide: infrasound drying for grain and biomass, co-funded by the European Union, with RISE, Skogforsk and KR Teknik as partners',
-    textInImage: true,
-    facts: [
-      ['Role', 'Intern'],
-      ['Work', 'Prototype, lab tests, documentation'],
-      ['Result', '50% less drying energy in trials'],
-    ],
-    tags: ['Infrasound', 'Prototyping', 'Lab testing'],
   },
   {
     id: 'pyquant',
