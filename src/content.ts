@@ -99,6 +99,7 @@ export const CHAPTERS: Chapter[] = [
     line: 'A Temporal Fusion Transformer in PyTorch that forecasts five trading days ahead with a p10 to p90 band. Paused for now, with a revival planned.',
     image: '/images/pyquant.jpg',
     alt: 'A five-day forecast for NVO: daily price history from March to July 2026, then a median forecast inside a p10 to p90 band',
+    position: 'right center',
     textInImage: true,
     facts: [
       ['Model', 'Temporal Fusion Transformer'],
