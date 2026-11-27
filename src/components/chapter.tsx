@@ -5,6 +5,7 @@ import type { Chapter as Ch } from '@/content'
 export default function Chapter({ chapter }: { chapter: Ch }) {
   const ref = useReveal<HTMLElement>()
   const isRepo = chapter.href?.includes('github')
+  const name = chapter.title.replace('\n', ' ')
 
   return (
     <section
@@ -49,21 +50,22 @@ export default function Chapter({ chapter }: { chapter: Ch }) {
                 <span key={t}>{t}</span>
               ))}
             </p>
-            {chapter.href && (
-              <a
-                className="go"
-                href={chapter.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={
-                  isRepo
-                    ? `Source code for ${chapter.title.replace('\n', ' ')} on GitHub, opens in a new tab`
-                    : 'Axel Sundqvist on LinkedIn, opens in a new tab'
-                }
-              >
-                {isRepo ? 'Source' : 'LinkedIn'} <span aria-hidden="true">→</span>
-              </a>
-            )}
+            {chapter.href &&
+              (isRepo ? (
+                <a
+                  className="go"
+                  href={chapter.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Source code for ${name} on GitHub, opens in a new tab`}
+                >
+                  Source <span aria-hidden="true">→</span>
+                </a>
+              ) : (
+                <a className="go" href={chapter.href} aria-label={`Write-up: ${name}`}>
+                  Write-up <span aria-hidden="true">→</span>
+                </a>
+              ))}
           </div>
         </div>
       </div>
