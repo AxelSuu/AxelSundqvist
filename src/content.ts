@@ -81,12 +81,12 @@ export const CHAPTERS: Chapter[] = [
     id: 'esp32',
     kicker: 'Personal embedded project, ESP32-S3',
     title: 'Pong over Wi-Fi\non an ESP32',
-    line: 'I built a wireless ESP-IDF project: the board raises its own Wi-Fi access point and communicates over WebSocket, with FreeRTOS tasks, queues and priorities.',
+    line: 'Players join the board’s own Wi-Fi and steer the paddles from their phones, over WebSocket.',
     image: '/images/esp32.jpg',
     alt: 'An ESP32-S3 development board wired to a small OLED display, resting on a page of handwritten Fourier analysis',
     facts: [
       ['Target', 'ESP32-S3'],
-      ['Runtime', 'FreeRTOS / ESP-IDF'],
+      ['Runtime', 'FreeRTOS, ESP-IDF'],
       ['Protocol', 'Wi-Fi AP, WebSocket, SPI'],
     ],
     tags: ['C', 'ESP-IDF', 'FreeRTOS', 'Wi-Fi'],
@@ -112,7 +112,7 @@ export const CHAPTERS: Chapter[] = [
     id: 'profile',
     kicker: 'Linköping and Stockholm',
     title: 'Background',
-    line: 'M.Sc. student at Linköping University, 2023 to 2028, specialising in communication systems. Shifts behind the bar at VilleValla.',
+    line: 'Fourth-year student specialising in communication systems. Outside the degree I build embedded projects on ESP32 and AVR, design my own PCBs and write drivers for SPI, I2C and UART.',
     facts: [
       ['Studying', 'M.Sc. Applied Physics and Electrical Engineering'],
       ['At', 'Linköping University, 2023 to 2028'],
