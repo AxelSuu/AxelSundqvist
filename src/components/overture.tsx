@@ -6,7 +6,7 @@ export default function Overture() {
     <header className="overture" id="top">
       <div className="overture-media">
         <FrameImage
-          src="/images/hero.jpg"
+          src="/images/esp32.jpg"
           alt="An ESP32-S3 board and a small OLED display running on a page of handwritten Fourier analysis"
           priority
           mobileVh={84}

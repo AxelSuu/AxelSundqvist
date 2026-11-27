@@ -50,14 +50,12 @@ a { color: inherit; text-decoration: none; }
   isolation: isolate;
 }
 
-/* The title card gets its own frame — a tighter crop of the bench than the
-   one chapter 02 shows, so the hero reads as texture and the full photo is
-   still a reveal later. */
+/* The title card uses the full-resolution bench photo, framed on the board. */
 .overture-media { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: #08080a; }
 .overture-media img {
   width: 100%; height: 100%;
   object-fit: cover;
-  object-position: 58% 30%;
+  object-position: 62% 45%;
   display: block;
   filter: grayscale(50%) brightness(0.74) contrast(0.92);
   transform: scale(1.06);
