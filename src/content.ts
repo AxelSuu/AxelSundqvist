@@ -32,17 +32,17 @@ export type Chapter = {
 export const CHAPTERS: Chapter[] = [
   {
     id: 'ericsson',
-    kicker: 'Ericsson Summer R&D Internship, Stockholm, 2026',
-    title: 'Where the software\ntouches silicon',
-    line: 'I developed radio hardware drivers for Ericsson’s radios, worked target agnostic so one implementation serves several platforms, and delivered the nightly CI hardware tests that verify them.',
+    kicker: 'Ericsson, Radio Unit XCS, Kista, summer 2026',
+    title: 'Radio unit drivers\nat Ericsson',
+    line: 'XCS is the embedded Linux control plane inside Ericsson’s radio units. I worked on its radio hardware drivers in C and Bash, mainly the internal Ethernet switch: ACL rules and rate limiting, 42 commits merged to master. I also automated hardware configuration tests that used to need expensive lab equipment, and they run in nightly CI.',
     image: '/images/ericsson-team.jpg',
     alt: 'The Radio Unit software team at Ericsson’s Kista campus',
     facts: [
-      ['Role', 'R&D Summer Intern'],
+      ['Role', 'R&D summer intern'],
       ['Team', 'Radio Unit XCS'],
       ['Stack', 'C, Bash, embedded Linux'],
     ],
-    tags: ['Radio hardware', 'Drivers', 'Hardware testing', 'CI'],
+    tags: ['Radio units', 'Switch drivers', 'Hardware testing', 'CI'],
   },
   {
     id: 'esp32',
