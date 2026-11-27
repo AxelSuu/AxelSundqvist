@@ -32,6 +32,8 @@ const blogs = defineCollection({
     /* Loads the KaTeX stylesheet and its fonts. Off by default: that is
      * ~300 kB a blog with no equations should not pay for. */
     math: z.boolean().default(false),
+    /* Built by the dev server only, so a half-written blog can live in git. */
+    draft: z.boolean().default(false),
   }),
 })
 

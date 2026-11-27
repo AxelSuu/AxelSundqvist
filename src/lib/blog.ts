@@ -72,5 +72,7 @@ export async function loadBlog(blogId: string) {
 }
 
 export async function listBlogs() {
-  return (await getCollection('blogs')).map((b) => b.id)
+  return (await getCollection('blogs', (b) => import.meta.env.DEV || !b.data.draft)).map(
+    (b) => b.id,
+  )
 }
