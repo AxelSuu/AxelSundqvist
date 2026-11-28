@@ -2,14 +2,9 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/python-2026/the-baseline",
-      "destination": "/python-2026/tldr",
+      "source": "/python-2026/:path*",
+      "destination": "/",
       "permanent": true
-    },
-    {
-      "source": "/python-2026/part-iii-python-around-another-language",
-      "destination": "/python-2026/",
-      "permanent": false
     }
   ]
 }
