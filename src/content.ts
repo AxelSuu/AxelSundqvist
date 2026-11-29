@@ -34,7 +34,7 @@ export const CHAPTERS: Chapter[] = [
     id: 'ericsson',
     kicker: 'Ericsson Kista, Radio Unit XCS, Summer 2026',
     title: 'Radio drivers\nat Ericsson',
-    line: 'I developed radio drivers, hardware tests and tooling for on custom ASIC 4G and 5G radios on embedded Linux',
+    line: 'I developed radio drivers, hardware tests and tooling for custom ASIC 4G and 5G radios on embedded Linux',
     image: '/images/ericsson-team.jpg',
     alt: 'The Radio Unit software team at Ericsson’s Kista campus',
     facts: [
@@ -43,7 +43,7 @@ export const CHAPTERS: Chapter[] = [
       ['Stack', 'C, Bash, embedded Linux, kiro-cli'],
     ],
     tags: ['Embedded Linux', 'Ethernet', 'Hardware testing', 'CI'],
-    href: '/ericsson/summer-2026',
+    //href: '/ericsson/summer-2026',
   },
   {
     id: 'infrasonik',
@@ -59,7 +59,7 @@ export const CHAPTERS: Chapter[] = [
       ['Result', 'Commercial Product'],
     ],
     tags: ['Infrasound', 'Prototyping', 'Lab testing'],
-    href: '/infrasonik/internship',
+    //href: '/infrasonik/internship',
   },
   {
     id: 'rust',
