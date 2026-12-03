@@ -39,7 +39,7 @@ export const CHAPTERS: Chapter[] = [
     alt: 'The Radio Unit software team at Ericsson’s Kista campus',
     facts: [
       ['Role', 'R&D Summer Intern'],
-      ['Team', 'Radio Unit XCS'],
+      ['Team', 'XCS'],
       ['Stack', 'C, Bash, embedded Linux, kiro-cli'],
     ],
     tags: ['Embedded Linux', 'Ethernet', 'Hardware testing', 'CI'],
@@ -47,7 +47,7 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     id: 'infrasonik',
-    kicker: 'Infrasonik, R&D intern, Stockholm, Dec 2022 to Apr 2023',
+    kicker: 'Infrasonik, Intern, Stockholm, Dec 2022 to Apr 2023',
     title: 'Drying grain\nwith sound',
     line: 'We took an infrasound grain dryer from idea to lab prototype to a RISE collaboration',
     image: '/images/infradryer.jpg',
