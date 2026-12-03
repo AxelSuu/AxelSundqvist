@@ -56,7 +56,7 @@ export const CHAPTERS: Chapter[] = [
     facts: [
       ['Role', 'Intern'],
       ['Work', 'Lab testing, Prototyping, Documentation'],
-      ['Result', 'Commercial Product'],
+      ['Result', '50% energy reduction'],
     ],
     tags: ['Infrasound', 'Prototyping', 'Lab testing'],
     //href: '/infrasonik/internship',
@@ -64,7 +64,7 @@ export const CHAPTERS: Chapter[] = [
   {
     id: 'rust',
     kicker: '',
-    title: 'Embedded web server\n in C and Rust',
+    title: 'Embedded web server\n in C and Rust on ESP32',
     line: 'Embedded FreeRTOS/lwIP C HTTP server ported to async Embassy/smoltcp Rust and benchmarked',
     image: '/images/rust-latency.jpg',
     alt: 'Chart of HTTP latency from a laptop on the same Wi-Fi, C on ESP-IDF 6.0 against Rust on esp-hal 1.2, per request type on a log scale',
@@ -114,9 +114,9 @@ export const CHAPTERS: Chapter[] = [
   },
   {
     id: 'profile',
-    kicker: 'Linköping and Stockholm',
+    kicker: 'Based in Linköping and Stockholm',
     title: 'Background',
-    line: 'Experience in wireless engineering, embedded systems, signal processing and PyTorch. Bar staff student pub VilleValla',
+    line: 'Engineering enthusiast with 5 years on GitHub with 1600+ contributions in the last year. Im also working behind the bar at student pub VilleValla in Linköping',
     facts: [
     ],
     tags: ['C', 'Bash', 'C++', 'Rust', 'Python', 'Infra/CI', 'Claude Code', 'ESP-IDF'],

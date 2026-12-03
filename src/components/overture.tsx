@@ -22,7 +22,7 @@ export default function Overture() {
 
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 40, flexWrap: 'wrap', alignItems: 'flex-end' }}>
         <p className="overture-sub">
-          M.Sc. student in Applied Physics & Electrical Engineering | Communication Systems @ LiU | Signal Processing, Embedded Systems, and Wireless Engineering
+          4th year M.Sc. student in Communication Systems at LiU. 2026 R&D summer intern on radio drivers at Ericsson. Interested in wireless communications and embedded systems in C and Rust, with 1600+ contributions in the last year.
         </p>
 
         <p style={{ display: 'flex', gap: 26, flexWrap: 'wrap' }}>
